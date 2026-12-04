@@ -35,7 +35,7 @@ END IntToHex;
 
 
 BEGIN
-  Out.String("Entre texto para convercao em HEX: ");
+  Out.String("Entre texto para conversao em HEX: ");
   In.Line(texto); Out.Ln;
 
   Out.String("Texto em hexadecimal (ASCII):"); Out.Ln;
