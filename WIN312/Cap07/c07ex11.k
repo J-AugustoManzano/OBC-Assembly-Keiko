@@ -41,7 +41,7 @@ LABEL FIM_FIBONACCI_BASE
 
 ! Retorna resp
 LDLW -4
-RETURND
+RETURNW
 END
 
 ! Função: Fibonacci(n) => fib
@@ -54,7 +54,7 @@ GLOBAL c07ex11.FibonacciBase
 CALLW 3
 
 ! Retorna FibonacciBase(n, 0, 1)
-RETURND
+RETURNW
 END
 
 PROC c07ex11.%main 0 0 0

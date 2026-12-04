@@ -31,7 +31,7 @@ LABEL FIM_FATORIAL_BASE
 
 ! Retorna resp
 LDLW -4
-RETURND
+RETURNW
 END
 
 ! Função: Fatorial(n) => fat
@@ -44,7 +44,7 @@ GLOBAL c07ex10.FATORIAL_BASE
 CALLW 2
 
 ! Retorna fat
-RETURND
+RETURNW
 END
 
 PROC c07ex10.%main 0 0 0

@@ -17,7 +17,7 @@ GLOBAL In.Int
 CALL 1
 
 ! Se valor for 1, 2 ou 3 então trate, senão erro
-LDGC c04ex03.valor
+LDGW c04ex03.valor
 DEC
 JCASE 3
 CASEL ESCREVA_UM
@@ -72,7 +72,7 @@ RETURN
 END
 
 ! Variável global
-GLOVAR c04ex03.valor 1
+GLOVAR c04ex03.valor 4
 
 ! Texto "Entre valor (1, 2 ou 3): "
 DEFINE c04ex03.%1

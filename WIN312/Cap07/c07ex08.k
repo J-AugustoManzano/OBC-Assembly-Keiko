@@ -28,7 +28,7 @@ LABEL FATORIAL
 
 ! Retorna resp
 LDLW -4
-RETURND
+RETURNW
 END
 
 PROC c07ex08.%main 0 0 0

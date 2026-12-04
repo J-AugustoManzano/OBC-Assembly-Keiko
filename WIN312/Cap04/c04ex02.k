@@ -12,11 +12,11 @@ CALL 1
 
 ! resto <- valor - 2 * (valor DIV 2)
 LDGW c04ex02.valor
+LDGW c04ex02.valor
 CONST 2
 DIV
 CONST 2
 TIMES
-LDGW c04ex02.valor
 MINUS
 STGW c04ex02.resto
 

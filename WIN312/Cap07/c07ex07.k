@@ -11,7 +11,7 @@ LDLF 16
 FEQ
 
 ! Retorna a = b
-RETURND
+RETURNW
 END
 
 PROC c07ex07.%main 0 0 0

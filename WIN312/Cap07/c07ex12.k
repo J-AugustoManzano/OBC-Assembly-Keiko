@@ -23,8 +23,8 @@ GLOBAL Calc.Somatorio
 CALLW 1
 STGW c07ex12.resultado
 
-! Escreva "Somatorio = "); 
-CONST 14
+! Escreva "Somatorio = "
+CONST 13
 GLOBAL c07ex12.%2
 GLOBAL Out.String
 CALL 2
