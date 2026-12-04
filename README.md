@@ -1,3 +1,2 @@
-Este repositório possui o conjunto de programas escritos na linguagem Oberon-2 do livro "OBC-Assembly: Introdução á programação em baixo nível compilador Oxford Oberon – VM Keiko" de Augusto Manzano que estará disponível durante o ano de 2026.
+Este repositório possui o conjunto de programas escritos em linguagem Assembly para a máquina virtual "Keiko Assembly". Este material é parte integrante de um livro em desenvolvimento. Os programas aqui publicados estão em fase de testes e alguns podem conter erros.
 
-O uso deste material está autorizado para aqueles que tenham o livro em mãos.
